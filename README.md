@@ -123,5 +123,4 @@ The sample data has 4 publishers, 5 authors, 10 books, 7 customers, 9 orders, 15
 ## Project Links
 
 - **Report:** submitted as PDF on Canvas
-- **Video demonstration:** [Paste video link here]
-- **GitHub repository:** [Paste repository link here]
+
