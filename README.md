@@ -2,8 +2,8 @@
 
 **Module:** B103 Databases & Big Data (Individual Project)
 **University:** Gisma University of Applied Sciences
-**Student:** [Your Full Name] | **Student ID:** [Your ID]
-**Video demonstration:** [Paste video link here]
+**Student:** rithithoshan thangavel | **Student ID:** GH1045659
+
 
 ---
 
